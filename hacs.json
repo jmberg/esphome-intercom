@@ -2,6 +2,6 @@
   "name": "VoIP Stack",
   "render_readme": true,
   "homeassistant": "2026.11.1",
-  "zip_release": true,
+  "zip_release": false,
   "filename": "voip_stack.zip"
 }
