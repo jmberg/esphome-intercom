@@ -325,7 +325,7 @@ class TrunkFormMixin:
                 vol.Optional(
                     CONF_TRUNK_AUTH_USERNAME, default=defaults[CONF_TRUNK_AUTH_USERNAME]
                 ): TextSelector(),
-                vol.Required(
+                vol.Optional(
                     CONF_TRUNK_PASSWORD, default=defaults[CONF_TRUNK_PASSWORD]
                 ): TextSelector(TextSelectorConfig(type=TextSelectorType.PASSWORD)),
                 vol.Required(
@@ -422,8 +422,6 @@ class TrunkFormMixin:
                 errors["base"] = "trunk_server_required"
             elif register and not user_input[CONF_TRUNK_USERNAME]:
                 errors["base"] = "trunk_username_required"
-            elif register and not user_input[CONF_TRUNK_PASSWORD]:
-                errors["base"] = "trunk_password_required"
             from ipaddress import IPv4Address
             media_address = str(user_input.get(
                 "trunk_outbound_media_address",
