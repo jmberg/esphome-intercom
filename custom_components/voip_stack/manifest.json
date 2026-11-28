@@ -10,7 +10,7 @@
     "tts"
   ],
   "codeowners": [
-    "@n-IA-hane"
+    "@jmberg"
   ],
   "config_flow": true,
   "dependencies": [
@@ -117,10 +117,10 @@
       "hostname": "w70b"
     }
   ],
-  "documentation": "https://github.com/n-IA-hane/esphome-intercom",
+  "documentation": "https://github.com/jmberg/esphome-intercom",
   "integration_type": "hub",
   "iot_class": "local_push",
-  "issue_tracker": "https://github.com/n-IA-hane/esphome-intercom/issues",
+  "issue_tracker": "https://github.com/jmberg/esphome-intercom/issues",
   "loggers": [
     "custom_components.voip_stack"
   ],
